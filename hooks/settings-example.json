@@ -1,0 +1,12 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash|mcp__.*",
+        "hooks": [
+          { "type": "command", "command": "node ~/.claude/hooks/draft-first-guard.js" }
+        ]
+      }
+    ]
+  }
+}
