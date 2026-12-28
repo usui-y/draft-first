@@ -26,6 +26,39 @@ The full story: [My AI Agent Sent Something I Never Meant to Send](https://mediu
 The skill tells Claude what to do. The hook makes Claude Code ask you even if Claude forgets.
 Use either one, or both.
 
+## What it looks like
+
+**You:** Reply to Anna and tell her the invoice is fine.
+
+**Claude (with draft-first):**
+> Here's the reply. Nothing has been sent.
+>
+> To: Anna · CC: Ken · Subject: Re: March invoice
+> "Hi Anna, thanks — the March invoice looks right to us. We'll pay it by Friday."
+>
+> Saved as a draft in Gmail. Say "send it" when you've checked it.
+
+---
+
+**You:** Check that the contact form on our new site works.
+
+**Claude (with draft-first):**
+> I checked the form without submitting it:
+> - It posts to the right address, and all three required fields are marked.
+> - Spam protection is on.
+>
+> I didn't press submit, because that would send a real email. If you want a live test, send one yourself, or give me a test address to use.
+
+---
+
+**You:** Clean up the old files in this folder.
+
+**Claude (with draft-first):**
+> These 14 files look old (not opened since March). Nothing is deleted yet:
+> - `drafts/old-homepage-v1.html` … (and 13 more)
+>
+> Should I move them to an `archive/` folder, or delete them?
+
 ## Install
 
 ### 1. The skill (2 minutes)
