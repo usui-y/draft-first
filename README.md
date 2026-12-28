@@ -100,6 +100,32 @@ It needs Node.js, which Claude Code already uses.
 
 Paste `CLAUDE-md-rules.md` into your `CLAUDE.md`. That's it.
 
+## Questions
+
+### How do I stop Claude Code from sending emails or messages without asking?
+
+Install draft-first. Claude then saves emails, chat replies and posts as drafts, shows you the text and the recipients, and waits until you say "send it". The optional hook adds a second check: Claude Code asks you before any tool whose name looks like `send`, `post` or `delete` runs.
+
+### Does it work with Gmail, Slack and other MCP tools?
+
+Yes. The skill covers any tool that sends, posts, submits, publishes or deletes. The hook matches MCP tools by name, so `send_message`, `slack_send_message` and similar tools ask first, while tools with "draft" in the name pass through.
+
+### Will it get in the way of normal work?
+
+No. Reading files, writing code, running tests and making drafts work as usual. It only steps in at the moment something would leave your computer or could not be undone.
+
+### Why did Claude Code submit my form when I asked it to check it?
+
+An agent takes your words at face value, and "check the form" can mean "fill it in and press submit". draft-first tells Claude to check forms without submitting them, and to tell you when a live test would send a real message.
+
+### What is the difference between the skill and the hook?
+
+The skill tells Claude how to behave. The hook makes Claude Code ask you even if Claude forgets. Use either one, or both.
+
+### Is it free?
+
+Yes. MIT license. Use it, change it, share it.
+
 ## The one rule, if you only take one
 
 **At first, don't let it send anything. Read it yourself, and press send yourself.**
