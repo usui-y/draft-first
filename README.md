@@ -30,7 +30,13 @@ Use either one, or both.
 
 ### 1. The skill (2 minutes)
 
-Copy the `skills/draft-first` folder into your skills folder:
+One command, with the [skills](https://skills.sh) installer:
+
+```bash
+npx skills add usui-y/draft-first
+```
+
+Or copy the `skills/draft-first` folder into your skills folder by hand:
 
 ```bash
 # for all your projects
