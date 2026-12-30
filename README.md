@@ -132,6 +132,10 @@ Yes. MIT license. Use it, change it, share it.
 
 Once you know how your agent behaves, you can loosen this. Starting strict and loosening later is much easier than the other way round.
 
+## Building a website?
+
+**[site-launch-check](https://github.com/usui-y/site-launch-check)** is a free skill that checks a small-business site before it goes online (leftover placeholders, invented reviews, page titles, phone layout, the contact form) and then walks you through going live, preview first.
+
 ## New to AI agents?
 
 I wrote a free guide for non-developers: what an AI agent is, how to set up Claude Code, and how to set rules like these from day one.
